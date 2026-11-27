@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["46M3TYM623.meta.cookbook.visionclaw.46M3TYM623"],
+        "components": [
+          { "/": "/visionclaw", "comment": "Meta AI's callback to the VisionClaw app" },
+          { "/": "/visionclaw/*", "comment": "the same, with anything after it" }
+        ]
+      }
+    ]
+  }
+}
